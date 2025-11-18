@@ -1,1 +1,1 @@
-Welcome to the projeto-qazando wiki!
+Documentação voltada para estudos do Site QAZANDO
