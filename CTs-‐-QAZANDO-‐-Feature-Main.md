@@ -1,4 +1,8 @@
->** Feature Main**
+**CENÁRIOS DE TESTES - QAZANDO**
+
+_https://automationpratice.com.br/_
+
+> ** Feature Main**
 
 **Cenário: Opção Promoções Especiais disponíveis—**
 
