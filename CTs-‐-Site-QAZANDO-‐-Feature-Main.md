@@ -1,4 +1,4 @@
-**> Feature Main**
+>** Feature Main**
 
 **Cenário: Opção Promoções Especiais disponíveis—**
 
