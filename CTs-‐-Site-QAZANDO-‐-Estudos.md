@@ -2,7 +2,7 @@ CENÁRIOS DE TESTES - QAZANDO
 
 https://automationpratice.com.br/
 
-> **Feature Login**
+> Feature Login
 
 Cenário: Login com Sucesso
 
