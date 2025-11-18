@@ -1,3 +1,7 @@
+**CENÁRIOS DE TESTES - QAZANDO**
+
+_https://automationpratice.com.br/_
+
 > **Feature Cadastro**
 
 **Cenário: Cadastrado com Sucesso**
