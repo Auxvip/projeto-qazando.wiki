@@ -1,6 +1,6 @@
 > **Link : https://automationpratice.com.br/**
 
-1-Requisitos (analisar criteriosamente)
+**1-Requisitos (analisar criteriosamente)**
 
 * -Ecommerce desenvolvido para testes
 * -Desenvolvido em Inglês e ao traduzir em português deve ser funcional e com tradução correta
